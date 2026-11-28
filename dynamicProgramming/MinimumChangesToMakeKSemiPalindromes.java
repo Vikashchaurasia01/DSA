@@ -1,4 +1,4 @@
-package dynamicprogramming;
+// package dynamicprogramming;
 
 /*
     Given a string s and an integer k, partition s into k substrings such that the letter changes needed to make each substring a semi-palindrome are minimized.

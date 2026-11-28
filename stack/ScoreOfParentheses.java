@@ -1,4 +1,4 @@
-package stack;
+// package stack;
 /*
     Given a balanced parentheses string s, return the score of the string.
 
