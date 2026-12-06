@@ -1,5 +1,4 @@
 import java.util.Stack;
-
 /*
     You are given a string s consisting of lowercase English letters.
     You must repeatedly perform the following operation while the string s has at least two consecutive characters:
